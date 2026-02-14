@@ -1,0 +1,371 @@
+2026-02-14 15:18:45,956 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:18:47,185 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:18:47,286 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:18:48,122 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:18:48,208 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:18:49,123 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:18:49,220 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:02,004 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:03,941 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:06,316 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:08,154 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:08,236 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:20:08,236 - healthcare_copilot - ERROR - v1/gemini-2.5-flash: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,239 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:20:08,239 - healthcare_copilot - ERROR - v1beta/gemini-2.5-flash: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,239 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-pro (v1 endpoint)
+2026-02-14 15:20:08,239 - healthcare_copilot - ERROR - v1/gemini-2.5-pro: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,239 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-pro (v1beta endpoint)
+2026-02-14 15:20:08,239 - healthcare_copilot - ERROR - v1beta/gemini-2.5-pro: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,239 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:20:08,239 - healthcare_copilot - ERROR - v1/gemini-2.0-flash: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,240 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:20:08,240 - healthcare_copilot - ERROR - v1beta/gemini-2.0-flash: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,240 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-1.5-flash (v1 endpoint)
+2026-02-14 15:20:08,240 - healthcare_copilot - ERROR - v1/gemini-1.5-flash: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,240 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-1.5-flash (v1beta endpoint)
+2026-02-14 15:20:08,240 - healthcare_copilot - ERROR - v1beta/gemini-1.5-flash: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,240 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-pro (v1 endpoint)
+2026-02-14 15:20:08,240 - healthcare_copilot - ERROR - v1/gemini-pro: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,240 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-pro (v1beta endpoint)
+2026-02-14 15:20:08,240 - healthcare_copilot - ERROR - v1beta/gemini-pro: Request failed - name 'requests' is not defined
+2026-02-14 15:20:08,240 - healthcare_copilot - ERROR - All GenAI models failed. Final error: v1beta/gemini-pro: Request failed - name 'requests' is not defined
+2026-02-14 15:20:44,960 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:45,780 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:45,885 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:45,999 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:56,970 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:59,595 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:20:59,674 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:21:21,132 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:21:21,134 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:21:35,871 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:21:35,873 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:21:45,125 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:21:45,128 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:22:01,286 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:23:34,469 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:24:52,363 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:24:52,908 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:24:57,849 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:26:45,632 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:26:47,233 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:26:47,321 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:27:00,416 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:27:00,416 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:27:18,734 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:27:18,737 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:27:28,168 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:27:28,171 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:27:42,456 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:31:11,004 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:31:23,785 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:32:22,739 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:32:23,168 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:32:23,266 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:32:24,744 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:32:25,593 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:32:34,710 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:32:34,892 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:33:42,106 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:33:44,493 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:33:44,573 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:33:46,782 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:33:46,785 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:33:47,528 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 13.38865346s.
+2026-02-14 15:33:47,528 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:33:48,246 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 12.634229776s.
+2026-02-14 15:33:48,247 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-pro (v1 endpoint)
+2026-02-14 15:33:48,808 - healthcare_copilot - WARNING - v1/gemini-2.5-pro: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro
+Please retry in 11.896351896s.
+2026-02-14 15:33:48,808 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-pro (v1beta endpoint)
+2026-02-14 15:33:49,296 - healthcare_copilot - WARNING - v1beta/gemini-2.5-pro: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro
+Please retry in 11.359175127s.
+2026-02-14 15:33:49,298 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:33:49,936 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 10.858851291s.
+2026-02-14 15:33:49,936 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:33:50,412 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 10.243822221s.
+2026-02-14 15:33:50,414 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-1.5-flash (v1 endpoint)
+2026-02-14 15:33:50,890 - healthcare_copilot - WARNING - v1/gemini-1.5-flash: 404 - models/gemini-1.5-flash is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:33:50,891 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-1.5-flash (v1beta endpoint)
+2026-02-14 15:33:51,533 - healthcare_copilot - WARNING - v1beta/gemini-1.5-flash: 404 - models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:33:51,534 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-pro (v1 endpoint)
+2026-02-14 15:33:52,006 - healthcare_copilot - WARNING - v1/gemini-pro: 404 - models/gemini-pro is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:33:52,006 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-pro (v1beta endpoint)
+2026-02-14 15:33:52,531 - healthcare_copilot - WARNING - v1beta/gemini-pro: 404 - models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:33:52,531 - healthcare_copilot - ERROR - All GenAI models failed. Final error: v1beta/gemini-pro: 404 - models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:35:38,536 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:35:39,375 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:35:42,082 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:35:42,163 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:35:43,200 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 17.792015665s.
+2026-02-14 15:35:43,203 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:35:44,331 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 16.961086222s.
+2026-02-14 15:35:44,332 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:35:44,828 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 15.826202958s.
+2026-02-14 15:35:44,829 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:35:45,933 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 14.855674837s.
+2026-02-14 15:35:45,933 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1 endpoint)
+2026-02-14 15:35:47,393 - healthcare_copilot - WARNING - v1/gemini-flash-latest: 404 - models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:35:47,393 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1beta endpoint)
+2026-02-14 15:35:51,091 - healthcare_copilot - INFO - GenAI Success with gemini-flash-latest
+2026-02-14 15:35:51,092 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:35:51,884 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 8.998897513s.
+2026-02-14 15:35:51,885 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:35:52,950 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 8.269193953s.
+2026-02-14 15:35:52,954 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:35:53,439 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 7.21324948s.
+2026-02-14 15:35:53,439 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:35:57,018 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 3.988991732s.
+2026-02-14 15:35:57,018 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1 endpoint)
+2026-02-14 15:35:57,933 - healthcare_copilot - WARNING - v1/gemini-flash-latest: 404 - models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:35:57,934 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1beta endpoint)
+2026-02-14 15:36:28,328 - healthcare_copilot - ERROR - v1beta/gemini-flash-latest: Request failed - HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)
+2026-02-14 15:36:28,328 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-pro-latest (v1 endpoint)
+2026-02-14 15:36:28,824 - healthcare_copilot - WARNING - v1/gemini-pro-latest: 404 - models/gemini-pro-latest is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:36:28,824 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-pro-latest (v1beta endpoint)
+2026-02-14 15:36:29,300 - healthcare_copilot - WARNING - v1beta/gemini-pro-latest: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3-pro
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3-pro
+Please retry in 31.355897921s.
+2026-02-14 15:36:29,300 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash-lite (v1 endpoint)
+2026-02-14 15:36:29,936 - healthcare_copilot - WARNING - v1/gemini-2.0-flash-lite: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite
+Please retry in 30.86224955s.
+2026-02-14 15:36:29,936 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash-lite (v1beta endpoint)
+2026-02-14 15:36:30,569 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash-lite: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite
+Please retry in 30.214373412s.
+2026-02-14 15:36:30,572 - healthcare_copilot - ERROR - All GenAI models failed. Final error: v1beta/gemini-2.0-flash-lite: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite
+Please retry in 30.214373412s.
+2026-02-14 15:37:15,890 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:37:16,336 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:37:16,386 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:37:50,253 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:37:50,337 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:37:51,253 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:37:51,253 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:37:52,009 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:37:52,009 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:37:52,473 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:37:52,473 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:37:52,941 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:37:52,941 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:37:54,717 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:37:54,719 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:37:55,442 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:37:55,442 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:37:56,173 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:37:56,173 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:37:56,700 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:37:56,703 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:37:57,162 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:37:57,163 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:38:05,924 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:38:05,924 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:38:06,646 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:38:06,647 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:38:07,393 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:38:07,393 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:38:07,882 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:38:07,882 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:38:08,496 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:38:08,497 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:38:38,814 - healthcare_copilot - ERROR - v1/gemini-2.5-flash-lite: Request failed - HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)
+2026-02-14 15:38:38,815 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1beta endpoint)
+2026-02-14 15:39:09,155 - healthcare_copilot - ERROR - v1beta/gemini-2.5-flash-lite: Request failed - HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)
+2026-02-14 15:39:09,156 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash-lite (v1 endpoint)
+2026-02-14 15:39:09,600 - healthcare_copilot - WARNING - v1/gemini-2.0-flash-lite: 429 - Quota Exceeded
+2026-02-14 15:39:09,600 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash-lite (v1beta endpoint)
+2026-02-14 15:39:10,043 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash-lite: 429 - Quota Exceeded
+2026-02-14 15:39:10,043 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1 endpoint)
+2026-02-14 15:39:10,475 - healthcare_copilot - WARNING - v1/gemini-flash-latest: 404 - models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:39:10,478 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1beta endpoint)
+2026-02-14 15:39:39,445 - healthcare_copilot - INFO - GenAI Success with gemini-flash-latest
+2026-02-14 15:39:39,447 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:39:40,580 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:39:40,581 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:39:41,664 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:39:41,664 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:39:42,404 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:39:42,404 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:39:42,892 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:39:42,893 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:39:45,613 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:39:45,614 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:39:46,349 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:39:46,351 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:39:47,074 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:39:47,074 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:39:47,569 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:39:47,569 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:39:48,060 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:39:48,060 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:39:52,483 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:40:48,200 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:40:48,419 - healthcare_copilot - ERROR - UI PDF Error: Invalid binary data format: <class 'bytearray'>
+2026-02-14 15:40:48,691 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:40:48,742 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:40:49,000 - healthcare_copilot - ERROR - UI PDF Error: Invalid binary data format: <class 'bytearray'>
+2026-02-14 15:40:59,255 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:40:59,458 - healthcare_copilot - ERROR - UI PDF Error: Invalid binary data format: <class 'bytearray'>
+2026-02-14 15:40:59,687 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:40:59,739 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:41:00,005 - healthcare_copilot - ERROR - UI PDF Error: Invalid binary data format: <class 'bytearray'>
+2026-02-14 15:41:28,256 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:41:48,484 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:41:48,564 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:41:54,406 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:41:54,406 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:41:55,186 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:41:55,186 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:41:55,656 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:41:55,656 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:41:56,163 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:41:56,164 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:41:57,928 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:41:57,932 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:41:58,643 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:41:58,643 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:41:59,366 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:41:59,366 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:41:59,842 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:41:59,843 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:42:00,319 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:42:00,322 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:42:05,974 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:42:05,977 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:42:06,719 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:42:06,719 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:42:07,460 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:42:07,460 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:42:07,946 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:42:07,946 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:42:08,484 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:42:08,485 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:42:16,580 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:42:16,582 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:42:17,288 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:42:17,288 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:42:17,978 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:42:17,978 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:42:18,574 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:42:18,575 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:42:19,214 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:42:19,214 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:42:21,797 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:42:21,799 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:42:22,519 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:42:22,519 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:42:23,247 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:42:23,249 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:42:23,706 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:42:23,706 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:42:24,336 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:42:24,338 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:42:29,776 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:42:29,926 - healthcare_copilot - ERROR - UI PDF Error: Invalid binary data format: <class 'bytearray'>
+2026-02-14 15:43:35,885 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:43:36,737 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:43:36,828 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:43:36,974 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:43:37,941 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:44:26,126 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:45:05,673 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:45:07,566 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
+2026-02-14 15:45:07,656 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:45:29,616 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash
+2026-02-14 15:45:29,619 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:45:30,564 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:45:30,566 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:45:31,303 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:45:31,303 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:45:31,779 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:45:31,779 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:45:32,303 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:45:32,305 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:45:33,700 - healthcare_copilot - WARNING - v1/gemini-2.5-flash-lite: 503 - This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+2026-02-14 15:45:33,700 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1beta endpoint)
+2026-02-14 15:45:35,103 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash-lite: 503 - This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+2026-02-14 15:45:35,103 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash-lite (v1 endpoint)
+2026-02-14 15:45:35,607 - healthcare_copilot - WARNING - v1/gemini-2.0-flash-lite: 429 - Quota Exceeded
+2026-02-14 15:45:35,607 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash-lite (v1beta endpoint)
+2026-02-14 15:45:36,168 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash-lite: 429 - Quota Exceeded
+2026-02-14 15:45:36,168 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1 endpoint)
+2026-02-14 15:45:36,814 - healthcare_copilot - WARNING - v1/gemini-flash-latest: 404 - models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-14 15:45:36,815 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-flash-latest (v1beta endpoint)
+2026-02-14 15:45:55,158 - healthcare_copilot - INFO - GenAI Success with gemini-flash-latest
+2026-02-14 15:45:55,158 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:45:55,836 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:45:55,839 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:45:56,643 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:45:56,643 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:45:57,141 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:45:57,143 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:45:57,777 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:45:57,777 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:46:00,499 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:46:00,500 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1 endpoint)
+2026-02-14 15:46:01,216 - healthcare_copilot - WARNING - v1/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:46:01,216 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash (v1beta endpoint)
+2026-02-14 15:46:01,923 - healthcare_copilot - WARNING - v1beta/gemini-2.5-flash: 429 - Quota Exceeded
+2026-02-14 15:46:01,923 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1 endpoint)
+2026-02-14 15:46:02,367 - healthcare_copilot - WARNING - v1/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:46:02,367 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.0-flash (v1beta endpoint)
+2026-02-14 15:46:02,948 - healthcare_copilot - WARNING - v1beta/gemini-2.0-flash: 429 - Quota Exceeded
+2026-02-14 15:46:02,948 - healthcare_copilot - INFO - Attempting GenAI analysis using gemini-2.5-flash-lite (v1 endpoint)
+2026-02-14 15:46:08,167 - healthcare_copilot - INFO - GenAI Success with gemini-2.5-flash-lite
+2026-02-14 15:55:48,517 - healthcare_copilot - INFO - Processing clinical document: Sample1.pdf
